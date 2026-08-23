@@ -30,7 +30,7 @@ export default function RootLayout({
     >
       <body className="min-h-screen bg-[#0d1117] text-gray-100 font-sans">
         {children}
-              <script src="https://su-slopads.vercel.app/api/promo.js" defer></script>
+              <script src="https://slopads-mlx.vercel.app/api/promo.js" defer></script>
       </body>
     </html>
   );

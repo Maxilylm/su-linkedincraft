@@ -2,7 +2,7 @@
 
 > Turn one outreach scenario into five ready-to-send LinkedIn messages, each written for a different stage of the conversation.
 
-**[Live demo](https://su-linkedincraft.vercel.app)**
+**[Live demo](https://linkedincraft-mlx.vercel.app)**
 
 Cold outreach on LinkedIn fails on format as often as it fails on content: a connection request has a hard 300-character limit, an InMail wants a subject line, a follow-up has to add value rather than just bump the thread. LinkedInCraft takes your purpose, who you are, what you are offering, and whatever you know about the target — including a pasted About section — and asks Llama 3.3 for all five formats at once, each with its own tone. Character counts are recalculated server-side from the actual message body rather than trusted from the model.
 
@@ -33,4 +33,4 @@ Requires `GROQ_API_KEY` in `.env.local`, read by the `/api/generate` route.
 
 ---
 
-Part of a series of 91 small web apps. [Browse them all](https://su-slopmachine.vercel.app).
+Part of a series of 91 small web apps. [Browse them all](https://lorenzoylosada.vercel.app).
